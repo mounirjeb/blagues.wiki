@@ -1,2 +1,3 @@
 -Téléchargez ESXI et la machine virtuelle centOS7 via ce lien.
+
 -Dézippez les deux archives en utilisant 7z ou WinRAR…
