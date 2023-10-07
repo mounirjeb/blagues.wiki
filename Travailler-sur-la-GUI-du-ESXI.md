@@ -142,3 +142,43 @@
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/d3aa9efc-426c-40ca-baa2-618e32577451">
 
 </details>
+
+5.2 -Définissez si vous voulez un utilisateur et un mot de passe: 
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/5b38a253-8689-4064-8a38-2c4064c0a9b6">
+</details>
+
+5.3 définissez un mot de passe pour l’utilisateur « root » :
+Ajoutez capture ici.
+
+**-Faites la même chose pour la machine « serveur » et la machine « routeur ».**
+
+6.création des ports groups
+   -  `mise en réseau`  >  `Ajouter un groupe de ports`  :
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/73e41032-8df9-4045-be41-86e08d01c962">
+</details>
+
+-Donnez un nom à ce port group (ex : port-group-10) , un ID du VLAN(ex :10) et  vswitch-0 comme commutateur virtuel ) + « Ajouter ».
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/ef5d82c7-9797-4865-abd7-0eb3a487f53f">
+</details>
+
+**-Faites la même chose pour le deuxième port group ( le nom va changer : ex : port-group-10 et l’ID du VLAN aussi (ex : 20)).**
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/1440c481-5126-4cf3-a63f-c855ee8b87a2">
+</details>
+
+-changez les paramètres pour que la machine serveur soit sur le « port-group-20 » et que la machine « client » soit sur le « port-group-10 » :
+-machines virtuelles > centos7_client > modifier :
+
+
+
