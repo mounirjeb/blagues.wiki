@@ -186,8 +186,16 @@ Ajoutez capture ici.
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/328f8441-7695-4fe4-9cc9-46417676bea6">
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/77e0ce12-8ad1-42c6-848d-bcb82c24ec7c">
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/63f6953a-3540-4c6f-bf03-65bfeaebde67">
+</details>
 
-
+-ajouter sur la machine routeur un adaptateur réseau : (machines virtuelles > centos7_routeur> modifier  > ajouter un adaptateur réseau >  + associer l’adaptateur réseau 1 au port-group-10 et l’adaptateur réseau2 au port-group-20 >enregistrer
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/8cf9afc6-db93-41db-b900-00a1544d9370">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/3ff867dc-90a9-4772-aaea-661b6ce8ed87">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/20cd6eb3-8b8e-4e75-8d1a-128bc5280271">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/8ef86b20-1bdf-4ea2-862e-c908ffdf5c58">
 
 </details>
 
