@@ -49,6 +49,7 @@
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/86e4fd6c-0ae2-4a6e-86b8-c5715875f4fe">
 </details>
 -3.allez ajouter l’ISO de centOS dans la banque de données :
+
 -3.1 `stockage` > nom de la banque de données > `créer un répertoire` > donner un nom (ex : ISO) > `créer un répertoire` :
 <details>
 <summary>❓</summary>
@@ -56,6 +57,7 @@
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/35ac7409-8657-45e6-9ba8-d5ec6867b68c">
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/864d284d-d9ef-4af6-8bd5-63cbfb936484">
 </details>
+
 -3.2 le dossier a bien été créé, cliquez sur ISO puis sur `télécharger` et indiquez l’emplacement de l’ISO téléchargé au début de ce tuto : 
 <details>
 <summary>❓</summary>
@@ -68,4 +70,75 @@
 <summary>❓</summary>
 <br>
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/1dac18ba-00a6-4420-aeda-3262ba1ae032">
+</details>
+4.-créer les machines virtuelles :
+
+-cliquez sur `Créer/enregistrer une VM `
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/4aac3111-aa11-427c-9f5c-0d1e52a0d7ed">
+</details>
+
+-appuyez sur `Créer une machine virtuelle`  + suivant :
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/dc90f64d-1455-482a-abc4-99c44334ce85">
+</details>
+
+-choisissez un nom à votre VM ex: centos7_client +  `Linux ` + (`CentOS 7(64bits)`) + `suivant` :
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/43e4b396-fd6b-45a1-ab0a-e4393d357f60">
+</details>
+
+-sélectionnez la banque de données créée auparavant + suivant :
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/5373f5fe-e8a6-4746-83c2-ec15282411da">
+</details>
+
+-Indiquez les configurations de la VM souhaitées ( ex :  1800Mo de RAM , 16Go de ROM)  et Choisissez dans `provisionnement du disque`  l’option ` A provisionnement dynamique`  :
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/7a450e26-14dc-4abe-b714-afc6d6207b12">
+</details>
+
+-Dans  `lecteur de CD/DVD 1`  choisissez  `Fichier ISO banque de données`  puis  `parcourir`  pour indiquer l’emplacement de l’ISO téléchargé au début:
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/237d7075-15a2-4c60-9c24-46fe2264b8ac">
+</details>
+
+-  `ISO`  +   `CentOS-7-x86_64-Minimal-2009 (1).iso` +   `SELECTIONNER` 
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/1bb59c3a-2f5d-423d-b552-0c35f7128d07">
+</details>
+
+-Vous voyez maintenant le résumé des configurations choisies, si tout est correct cliquez sur  `Terminer` :
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/f22df9f0-d922-4edd-abd9-51449f268244">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/5aff1cf4-c785-4c0a-8c60-63446afc5fdf">
+</details>
+
+**-faites la même chose pour créer la machine qui jouera le rôle de « serveur » et l’autre qui jouera le rôle du « routeur », les étapes seront les mêmes : la seule chose qui va changer c’est le nom de la VM( ex « centos7_serveur » et « centos7_routeur ».**
+
+5.-configuration de la machine virtuelle :
+
+5.1 - choisissez votre langue + « Poursuivre » +  « Démarrer l’installation
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/0ede54c4-a0ed-45de-8ffb-b414238e4d13">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/d3aa9efc-426c-40ca-baa2-618e32577451">
+
 </details>
