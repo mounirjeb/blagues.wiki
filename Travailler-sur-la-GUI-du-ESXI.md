@@ -179,6 +179,18 @@ Ajoutez capture ici.
 
 -changez les paramètres pour que la machine serveur soit sur le « port-group-20 » et que la machine « client » soit sur le « port-group-10 » :
 -machines virtuelles > centos7_client > modifier :
+<details>
+<summary>❓</summary>
+<br>
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/210ff8b8-ecf6-4f65-9dfe-1cc98e734206">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/328f8441-7695-4fe4-9cc9-46417676bea6">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/77e0ce12-8ad1-42c6-848d-bcb82c24ec7c">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/63f6953a-3540-4c6f-bf03-65bfeaebde67">
+
+
+
+</details>
+
 
 
 
