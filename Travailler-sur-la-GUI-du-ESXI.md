@@ -196,6 +196,7 @@ Ajoutez capture ici.
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/3ff867dc-90a9-4772-aaea-661b6ce8ed87">
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/20cd6eb3-8b8e-4e75-8d1a-128bc5280271">
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/8ef86b20-1bdf-4ea2-862e-c908ffdf5c58">
+<img src="https://github.com/mounirjeb/blagues/assets/114408499/93d41d63-99e7-49bd-a01e-e0b33f55919b">
 
 </details>
 
