@@ -70,7 +70,7 @@
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/f3dbe6cb-bb32-4add-879f-e58f3ecad9d2">
 </details>
 
--Définissez un mot de passe pour l’utilisateur `root` (Critères du mot de passe accessibles via <a href="https://blogs.virtualmaestro.in/2020/04/27/esxi-7-password-policy/">le lien</a> : 
+-Définissez un mot de passe pour l’utilisateur `root` (Critères du mot de passe accessibles via <a href="https://blogs.virtualmaestro.in/2020/04/27/esxi-7-password-policy/" target="_blank">le lien</a> : 
 <details>
 <summary>❓</summary>
 <br>
