@@ -1,6 +1,6 @@
 -Ouvrez votre VMware workstation ou virtualBox ( ce tutoriel utilise VMware workstation)
 
--Appuyez sur « Create a New Virtual Machine »
+-Appuyez sur  `Create a New Virtual Machine` 
 <details>
 <summary>❓</summary>
 <br>
@@ -21,7 +21,7 @@
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/5d7d1adb-1cd9-4db1-a10f-060784fe8fec">
 </details>
 
--Renseignez la taille de ROM de la VM(c’est recommandé de mettre au minimum 142GB ) et cocher l’option  `split virtual disk into multiple files `
+-Renseignez la taille de ROM de la VM(c’est recommandé de mettre au minimum **142GB** ) et cocher l’option  `split virtual disk into multiple files `
 <details>
 <summary>❓</summary>
 <br>
