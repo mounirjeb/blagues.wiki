@@ -1,3 +1,3 @@
--Téléchargez ESXI et la machine virtuelle centOS7 via ce lien.
+-Téléchargez ESXI et la machine virtuelle centOS7 via <a href="https://ephec-my.sharepoint.com/:f:/g/personal/he202066_students_ephec_be/EvPoSuckrZ5Cl0C5QiLIf_4BVcxoo78vTKBWPAcaFOL_1g?e=naWSH7">ce lien</a> .
 
 -Dézippez les deux archives en utilisant 7z ou WinRAR…
