@@ -10,6 +10,7 @@
    - [ 4.1 Ajouter une banque de données](https://github.com/mounirjeb/blagues/wiki/4.1-Ajouter-une-banque-de-données)
    - [ 4.2 Ajouter l’ISO de centOS dans la BdD](https://github.com/mounirjeb/blagues/wiki/4.2-Ajouter-l’ISO-de-centOS-dans-la-BdD)
    - [ 4.3 Créer les machines virtuelles](https://github.com/mounirjeb/blagues/wiki/4.3-Créer-les-machines-virtuelles)
+   - [ 4.4 Installation des machines virtuelles]()
 
    
 5. [Configuration des VMs](https://github.com/mounirjeb/blagues/wiki/5.-Configuration-des-VMs)
