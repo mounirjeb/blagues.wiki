@@ -7,3 +7,5 @@
 3. [Installation de ESXI](https://github.com/mounirjeb/blagues/wiki/Installation-de-ESXI)
 
 4. [Travailler sur la GUI du ESXI](https://github.com/mounirjeb/blagues/wiki/Travailler-sur-la-GUI-du-ESXI)
+
+5. [Configuration des VMs]()
