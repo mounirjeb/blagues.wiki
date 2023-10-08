@@ -9,8 +9,7 @@
 4. [Travailler sur la GUI du ESXI](https://github.com/mounirjeb/blagues/wiki/Travailler-sur-la-GUI-du-ESXI)
    - [ 4.1 Ajouter une banque de données](https://github.com/mounirjeb/blagues/wiki/4.1-Ajouter-une-banque-de-données)
    - [ 4.2 Ajouter l’ISO de centOS dans la BdD](https://github.com/mounirjeb/blagues/wiki/4.2-Ajouter-l’ISO-de-centOS-dans-la-BdD)
-
-
+   
 5. [Configuration des VMs](https://github.com/mounirjeb/blagues/wiki/5.-Configuration-des-VMs)
    - [ 5.1 Installation Apache](https://github.com/mounirjeb/blagues/wiki/5.1-Installation-Apache)
    - [ 5.2 Configuration des adresses IP statiques](https://github.com/mounirjeb/blagues/wiki/5.2-Configuration-des-adresses-IP-statiques)
