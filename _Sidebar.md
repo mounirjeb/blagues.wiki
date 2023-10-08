@@ -8,4 +8,4 @@
 
 4. [Travailler sur la GUI du ESXI](https://github.com/mounirjeb/blagues/wiki/Travailler-sur-la-GUI-du-ESXI)
 
-5. [Configuration des VMs]()
+5. [Configuration des VMs](https://github.com/mounirjeb/blagues/wiki/5.-Configuration-des-VMs)
