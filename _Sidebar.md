@@ -21,5 +21,5 @@
    - [ 5.4 Installation de links](https://github.com/mounirjeb/blagues/wiki/5.4-Installation-de-links)
    - [ 5.5 Accéder au site web](https://github.com/mounirjeb/blagues/wiki/5.5-Accéder-au-site-web)
 
-6. [Conclusion]()
+6. [Conclusion](https://github.com/mounirjeb/blagues/wiki/6.-Conclusion)
    
