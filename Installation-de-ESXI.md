@@ -7,7 +7,7 @@
 <img src="https://github.com/mounirjeb/blagues/assets/114408499/eeb0f088-583b-48ef-8ba9-f859681e1b14">
 </details>
 
--Cochez la case  `installer disc image file(iso)`  puis appuyez sur browze pour indiquer l’emplacement de l’ISO installé dans la section « 02-Matériels nécessaires » puis `suivant`.
+-Cochez la case  `installer disc image file(iso)`  puis appuyez sur browze pour indiquer l’emplacement de l’ISO installé dans la section <a href="https://github.com/mounirjeb/blagues/wiki/Matériels-nécessaires"> 02-Matériels nécessaires </a> puis `suivant`.
 <details>
 <summary>❓</summary>
 <br>
