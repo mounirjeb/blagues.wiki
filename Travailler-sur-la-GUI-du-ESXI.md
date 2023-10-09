@@ -1,1 +1,1 @@
-Dans cette partie nous allons travailler sur l'interface graphique de ESXI, passez aux sous sections pour savoir plus
+Dans cette partie nous allons travailler sur l'interface graphique de ESXI, passez aux sous-sections pour savoir plus
