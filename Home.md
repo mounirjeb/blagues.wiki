@@ -1,1 +1,1 @@
-Welcome to the blagues wiki!
+Welcome to my wiki!
